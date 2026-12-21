@@ -59,7 +59,7 @@ The analysis produces:
 
 The analysis uses the evaluation scores stored in `scores.csv`. Running the script again with the same input file produces the same summary calculations.
 
-The overlap percentages (column `claude_estimated_overlap_percent`) come from a keyword-matching script in `scripts/`. It checks how many key details of the real paper's design (models, datasets, methods, settings) also appear in each generated design. It is a rough measure and not a text-similarity score. The file paths at the top of the scripts must be changed to run them locally.
+The overlap percentage (`claude_estimated_overlap_percent`) indicates how many key details of the real paper's experimental design (models, datasets, methods and settings) also appear in each generated design. It is a rough measure and not a formal text-similarity score.
 
 The designs were generated manually in the public chat interfaces, one round per paper and model, in a new chat each time.
 
