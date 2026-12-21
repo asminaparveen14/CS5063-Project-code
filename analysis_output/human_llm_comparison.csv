@@ -1,0 +1,6 @@
+design_id,llm_judge_total_out_of_12,human_total_out_of_12
+P1_A_ChatGPT,11,11.0
+P1_B_Claude,12,10.0
+P2_B_Gemini,12,10.0
+P3_A_Gemini,10,10.0
+P3_B_ChatGPT,10,11.0

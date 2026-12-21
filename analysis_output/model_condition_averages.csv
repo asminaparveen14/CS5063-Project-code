@@ -1,0 +1,7 @@
+generating_model,condition,llm_judge_total_out_of_12
+ChatGPT,A,11.333333333333334
+ChatGPT,B,10.666666666666666
+Claude,A,12.0
+Claude,B,12.0
+Gemini,A,10.666666666666666
+Gemini,B,11.666666666666666

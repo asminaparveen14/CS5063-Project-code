@@ -1,0 +1,7 @@
+Criterion,Average score
+hypothesis,2.0
+baselines,1.9444444444444444
+data_metrics,1.9444444444444444
+controls_ablations,2.0
+statistics,2.0
+reproducibility,1.5
