@@ -69,4 +69,4 @@ This code analyses the experimental-design evaluations. It does not execute the 
 
 8. AI Use
 
-CHATGPT assisted with preparing the initial draft of this README. I ran the code and checked the outputs. The LLM-judge scores were produced by Claude, which was also one of the three models being tested.
+CHATGPT helped with the first draft of this README. Claude helped to simplify the analysis code and to correct this README.I ran the code and checked the outputs. The LLM-judge scores were produced by Claude, which was also one of the three models being tested.
