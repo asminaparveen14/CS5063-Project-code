@@ -51,7 +51,7 @@ The analysis produces:
 - Model averages by condition.
 - Overall Condition A and Condition B averages.
 - Average scores for each evaluation criterion.
-- Claude-estimated overlap averages by condition.
+- Overlap averages by condition (keyword-based).
 - Human and LLM-judge total-score comparisons.
 - Criterion-level agreement and Cohen's kappa.
 
